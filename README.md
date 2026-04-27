@@ -1,6 +1,6 @@
 # Purpose
 I built this class for several reasons : 
-- There are some console C++ application I have worked on where I need to display data on screen in table, so I needed something to help me do that quickly.
+- There are some console C++ application I have worked on where I needed to display data on screen in tables, so I needed something to help me do that quickly.
 - To practice OOP.
 - To have fun :)
 
