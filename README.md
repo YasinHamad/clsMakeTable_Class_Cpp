@@ -209,7 +209,7 @@ Output :
 ```
 
 When using `VerticalPadding >= 1`, you can use the `VerticalPosition` and the `HorizontalPosition` to put the cell's content where you want.  
-Since each one gives you 3 choices, then they both give you 9 choices  
+Since each one gives you 3 choices, then they both give you 9 choices.  
 `up-center`, `up-left`, `up-right`.  
 `center-center`, `center-left`, `center-right`.  
 `down-center`, `down-left`, `down-right`.  
